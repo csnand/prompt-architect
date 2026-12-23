@@ -1,0 +1,4 @@
+interface:
+  default_prompt: Optimize this prompt for an LLM
+  display_name: Prompt Architect
+  short_description: Design, diagnose and refine prompts
