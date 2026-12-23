@@ -1,0 +1,29 @@
+{
+  "interface": {
+    "capabilities": [
+      "skills"
+    ],
+    "category": "Productivity",
+    "composerIcon": "./assets/gpt-icon.png",
+    "defaultPrompt": [
+      "Optimize this prompt for an LLM",
+      "Turn my idea into a reusable prompt",
+      "Add success criteria to this prompt"
+    ],
+    "developerName": "catmonad.com",
+    "displayName": "Prompt Architect",
+    "logo": "./assets/gpt-icon.png",
+    "longDescription": "Optimizes rough prompts into structured, precise, high-performing LLM prompts.",
+    "shortDescription": "Design and refine prompts"
+  },
+  "name": "prompt-architect",
+  "version": "0.5.0",
+  "description": "Optimizes rough prompts into structured, precise, high-performing LLM prompts.",
+  "author": {
+    "name": "catmonad.com",
+    "url": "https://catmonad.com"
+  },
+  "keywords": [],
+  "skills": "./skills",
+  "repository": "https://github.com/csnand/prompt-architect"
+}
